@@ -1,0 +1,215 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    flex-direction: column;
+    overflow: hidden;
+    background-color: #022024;
+}
+.container{
+    height: 650px;
+    width: 800px;
+    background-color:#FF7B00;
+    border-radius: 20px;
+    position: absolute;
+    /* pointer-events: all; */
+    display: flex;
+    justify-content:start;
+    align-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+     opacity: 1;
+    transition: all 0.7s ease-in-out 0s;
+   
+}
+.question_bar{
+    height: 50px;
+    width: 620px;
+    background-color:#0A0F0D;
+    border-radius: 20px;
+    color: goldenrod;
+    font-size: 25px;
+    font-weight: bolder;
+    line-height: 50px;
+    text-align: center;
+    margin-top: 40px;
+}
+.options{
+    height: 300px;
+    width: 600px;
+    /* background-color: red; */
+    color: goldenrod;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    align-content: start;
+    flex-direction: column;
+    gap: 20px;
+}
+.tick{
+    margin-top: 15px;
+    height: 40px;
+    width: 600px;
+    background-color:#0A0F0D;
+    border-radius: 20px;
+    line-height: 40px;
+    padding-left: 20px;
+    font-size: 25px;
+    font-weight: bolder;
+    display: flex;
+}
+.tick p{
+    padding-left: 20px;
+}
+.check{
+    appearance: none;
+
+    cursor: pointer;
+    height: 30px;
+    width: 30px;
+    background-color: black;
+    margin-top:5px;
+    border-radius: 10px;
+    opacity: 0;
+    outline: 2px solid yellow;
+    /* pointer-events: all; */
+    transition: all 0.5s ease-in-out 0s;
+}
+.check:checked{
+    content: url(check.png);
+    background-size: cover;
+    /* background-color:#a233ac; */
+    background-color: transparent;
+    color: goldenrod;
+      /* box-shadow: 2px 0px 2px white; */
+}
+.btn_panel{
+    height: 60px;
+    width: 500px;
+    /* background-color: lightblue; */
+    border-radius: 20px;
+    color: goldenrod;
+    font-size: 20px;
+    font-weight: bolder;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 80px;
+}
+#Start{
+    height: 30px;
+    width: 200px;
+    background-color: black;
+    border-radius: 20px;
+    text-align: center;
+    line-height: 30px;
+    cursor: pointer;
+    transition: all 0s ease-in-out 0s;
+}
+#Start:active{
+    background-color: #FF7B00;
+    color: white;
+      outline: 2px solid white;
+}
+
+#Next{
+    opacity: 0;
+    height: 30px;
+    width: 200px;
+    background-color: black;
+    border-radius: 20px;
+    text-align: center;
+    line-height: 30px;
+    cursor: pointer;
+      transition: all 0s ease-in-out 0s;
+}
+#Next:active{
+    background-color:#FF7B00;
+    color: white;
+    outline: 2px solid white;
+    
+}
+.score_hero{
+    opacity: 0;
+    height: 60px;
+    width: 200px;
+    background-color: #0A0F0D;
+    border-radius: 20px;
+    font-size: 40px;
+    font-weight: bolder;
+    text-align: center;
+    color: goldenrod;
+    line-height: 60px;
+    margin-bottom: 4px;
+      transition: all 0.7s ease-in-out 0s;
+
+}
+.result_board {
+    position: relative;
+    margin: 100px;
+    height: 350px;
+    width: 600px;
+    background-color:#FF7B00;
+    color: black;
+    border-radius: 20px;
+    pointer-events: none; /* ✅ Initially not clickable */
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    align-content: center;
+    flex-direction: column;
+    gap: 26px;
+    opacity: 0;
+    transition: all 0.7s ease-in-out 0s;
+}
+
+.result_board.active {
+    opacity: 1;
+    pointer-events: auto; /* ✅ Clickable only when visible */
+}
+
+ h2{
+   font-size: 40px;
+    margin: 30px;
+    border-bottom: 4px solid black;
+}
+.result_Figure{
+    height: 90px;
+    width: 200px;
+    background-color: rgb(116, 40, 40);
+    line-height: 90px;
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+    border-radius: 20px;
+    color: goldenrod;
+      
+} 
+ #restartbtn{
+    cursor: pointer;
+    height: 50px;
+    width: 200px;
+    line-height: 50px;
+    text-align: center;
+    font-size: 35px;
+    font-weight: bolder;
+    border-radius: 20px;
+    background-color:#FF7B00;
+    outline: 2px solid black;
+} 
+#restartbtn:active{
+    background-color:transparent;
+    color: black;
+    outline: 2px solid white;
+} 
+
+
+
